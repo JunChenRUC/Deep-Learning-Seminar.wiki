@@ -95,7 +95,7 @@ This seminar session is of the advanced module for source code review. Only the 
 * Launch single-node training of MLP using SINGA
 * Launch distributed training of MLD using SINGA
 
-# Optional Sessions (Depending on whether we have time…):
+# Optional Sessions:
 ## Wk9	Jun 17 	Code Review: CNN (Advanced Module)		
 This seminar session reviews the source code of CNN and its application in image classification in Apache SINGA.
 * CNN training: Example “cifar10” in SINGA
