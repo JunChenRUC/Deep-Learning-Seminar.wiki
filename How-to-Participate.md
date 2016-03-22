@@ -4,8 +4,8 @@ A Github repo (https://github.com/JunChenRUC/Deep-Learning-Seminar) is set up fo
 
 If you have any further questions, please no hesitate send email to the organizers:
 
-Zhe Zhao	PhD Student	Room 455, Info Building	1152543959@qq.com
+Zhe Zhao, PhD Student, Room 455, Info Building, 1152543959@qq.com
 
-Jun Chen	PhD Student	Room 455, Info Building	chenjun2013@ruc.edu.cn
+Jun Chen, PhD Student, Room 455, Info Building, chenjun2013@ruc.edu.cn
 
-Ju Fan	Associate Professor	Room 443, Info Building	fanj@ruc.edu.cn
+Ju Fan, Associate Professor, Room 443, Info Building, fanj@ruc.edu.cn
