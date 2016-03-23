@@ -17,7 +17,7 @@ This seminar session provides a brief introduction to Deep Learning, including t
 
 ## Wk2	Apr 1   	Preliminaries: Linear/Logistic Regression
 
-**Speaker: TBD**
+**Speaker: BoFang Li, PhD Student libofangfang@163.com
 
 This seminar session introduces Linear/Logistic Regression (LR) as preliminaries of Deep Learning due to three reasons:
  
@@ -29,7 +29,7 @@ Reading list: Chapters 1, 2, 3 in [9], [17]
   
 ## Wk3	Apr 15   	Multiple Layers Perceptron (MLP) and Training Framework
 
-**Speaker: TBD**
+**Speaker: ChuanJie Lin, jaybeatlin1028@163.com
 
 This seminar session introduces Multiple Layers Perceptron (MLP), which is the most fundamental model in Neural Networks (NNs). 
 * Feed forward: Full connection plus activate function
@@ -43,7 +43,7 @@ Reading list: [10], [11], [12], [13]
 
 ## Wk4	Apr 22		Convolutional Neural networks (CNN)
 
-**Speaker: TBD**
+**Speaker: ChuanJie Lin, jaybeatlin1028@163.com
 		
 This seminar session introduces Convolutional Neural Networks (CNN), which can be viewed as a special MLP with local and shared weights. In particular, the network structure of CNN is different from MLP due to the convolutional and pooling layers. Correspondingly, the key difference in the training process of CNN is the way of computing derivatives in these two layers.
 * Why CNN works
@@ -55,7 +55,7 @@ Reading list: [14], [15], [16]
 
 ## Wk5	May 6		Recurrent Neural Networks (RNN)
 
-**Speaker: TBD**
+**Speaker: BoFang Li, PhD Student libofangfang@163.com
 
 This session introduces Recurrent Neural Networks (RNN), which has achieved great success in sequence processing, such as natural language processing (NLP).
 * Why RNN works
