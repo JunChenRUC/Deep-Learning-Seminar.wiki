@@ -15,7 +15,7 @@ This seminar session provides a brief introduction to Deep Learning, including t
     + Speech Recognition: Energy model (DNN-DBN [6])
     + NLP: Recurrence Neural Networks (RNN, GRU, LSTM [7], [8])
 
-*Download:* [Slides] (https://github.com/JunChenRUC/Deep-Learning-Seminar/blob/master/introduction_to_deeplearning.ppt)
+**Download:** [Slides] (https://github.com/JunChenRUC/Deep-Learning-Seminar/blob/master/introduction_to_deeplearning.ppt)
 
 ## Wk2	Apr 1   	Preliminaries: Linear/Logistic Regression
 
